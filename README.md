@@ -1,0 +1,1 @@
+# spa-register-admin-funcionando
